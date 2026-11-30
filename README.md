@@ -178,7 +178,7 @@ from this repo and set `BITFLIX_EDITION` (and `BITMOVIN_PLAYER_KEY`) in its envi
 The titles are the same fictional Bitflix catalogue and demo streams in every edition. Real sports and news footage
 is not freely licensed, so a production edition would plug in the provider's own catalogue.
 
-**TV hand-off in Discover.** Casting is blocked inside both hosts, so Discover's film screen has a "Watch on TV"
+**TV hand-off in Discover.** Casting is blocked inside the hosts, so Discover's film screen has a "Watch on TV"
 button instead: it shows a QR code and the link for the film (a `tvUrl` deep link into the provider's TV app where
 the catalogue has one, otherwise the watch page). Scan it with a phone or a TV app's camera.
 
