@@ -192,7 +192,7 @@ A Bitmovin Player license only works on the domains you register for it in the
 
 If the MCP app does not render:
 
-- Use the Claude, ChatGPT or Grok. Not every MCP host renders MCP Apps views; some may show only the tool call and
+- Use Claude, ChatGPT or Grok. Not every MCP host renders MCP Apps views; some may show only the tool call and
   its text result.
 - Update the Claude/ChatGPT app. MCP Apps support is new, and older versions may not render views.
 - Open the MCP URL (e.g. `https://foo-bar-42.alpic.dev/mcp`) in a web browser. A running server answers with a
@@ -216,6 +216,12 @@ Depending on which host is used, the following features may behave differently o
 - Client-side advertising
 
 Run the `run_diagnostics` tool in your host to see what it permits.
+
+By host, as of our latest tests:
+
+- **ChatGPT:** DRM works everywhere. Fullscreen works on the web and iOS, not yet in the desktop app.
+- **Claude:** DRM isn't supported yet. Fullscreen works in Safari and on iOS, not yet in the desktop app or Chrome.
+- **Grok:** DRM is partially supported. Fullscreen works on iOS, not yet on the web.
 
 For Bitflix Discover specifically:
 
